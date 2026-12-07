@@ -5,9 +5,10 @@
 </p>
 
 <h1 align="center">Hi, I'm Ghulam Mustafa 👋</h1>
+<h3 align="center">Full Stack Developer | Web Designer | Teaching Assistant</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=900&lines=Web+Designer+%26+Frontend+Developer;Teaching+Assistant+%7C+HTML+%E2%80%A2+CSS+%E2%80%A2+Bootstrap;Learning+JavaScript+%26+Modern+Frontend;Building+Clean%2C+Responsive+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=950&lines=Full+Stack+Developer;Building+End-to-End+Web+Applications;Frontend+%2B+Backend+%2B+Database;Teaching+%7C+Coding+%7C+Building+Real+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -18,18 +19,39 @@
 
 ## About Me
 
-- 💻 **Web Designer** and **Teaching Assistant** helping students learn **HTML, CSS, and Bootstrap**.
-- 🌱 Currently exploring **JavaScript** and modern frontend development.
-- 🎨 I enjoy building **clean, responsive, and user-friendly** web interfaces.
-- 🎯 Goal: grow into a professional frontend developer and create impactful digital products.
+- 💻 I'm a **Full Stack Developer** who enjoys building complete web applications from UI to backend.
+- 🎨 Strong foundation in **web design** and responsive frontend development.
+- 🧠 I also work as a **Teaching Assistant**, helping students learn **HTML, CSS, and Bootstrap**.
+- 🌱 Currently sharpening my skills in **JavaScript, backend development, APIs, and databases**.
+- 🚀 I like turning ideas into real, usable products with clean and practical code.
 
 ---
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode" />
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react" />
 </p>
+
+### Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
+
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+---
+
+## What I Do
+
+- Build responsive and modern user interfaces
+- Develop backend APIs and server-side logic
+- Work with databases and full application flows
+- Create real-world projects and keep improving through hands-on practice
 
 ---
 
@@ -83,6 +105,6 @@
 </p>
 
 <p align="center">
-  <i>Made with ❤️ by Ghulam Mustafa</i><br/>
-  <sub>Teaching Assistant • Web Designer • Frontend Developer in Progress</sub>
+  <i>Building clean interfaces, solid backends, and complete web experiences.</i><br/>
+  <sub>Full Stack Developer • Teaching Assistant • Lifelong Learner</sub>
 </p>
